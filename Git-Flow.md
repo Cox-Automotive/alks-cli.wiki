@@ -8,5 +8,5 @@
     1. Merge the PR to `master`
     1. Create a tag on the head of the master branch with `git tag -a '1.0.0' -m 'tag description'` where `1.0.0` is the version (without a 'v' prefix) and `tag description` is a description of the changes in the new tag
     1. Push the new tag to this repo with `git push origin --tags`
-    1. Draft a new release in the Release tab in Github
+    1. Draft a new release in the Release tab in Github (again without the 'v' prefix)
     1. Run `npm publish` on the newly updated master branch
