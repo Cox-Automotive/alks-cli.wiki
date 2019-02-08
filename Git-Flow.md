@@ -3,7 +3,7 @@
 1. Another user should either approve the PR, reject the PR, or request changes
 1. Then, if the PR was approved, the contributor who submitted the PR should
     1. Merge the PR to the `develop` branch
-    1. Add a commit that updates the version number in `package.json`
+    1. Add a commit that updates the version number in `package.json` and updates the `changelog.txt` file 
     1. Create a PR from `develop` to `master`
     1. Merge the PR to `master`
     1. Create a tag on the head of the master branch with `git tag -a '1.0.0' -m 'tag description'` where `1.0.0` is the version (without a 'v' prefix) and `tag description` is a description of the changes in the new tag
